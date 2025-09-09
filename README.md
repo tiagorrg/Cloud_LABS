@@ -70,3 +70,5 @@ git checkout -b new_branch
 
 git add 1.txt
 git commit -m "add new row to 1.txt"
+git checkout main
+git merge my_first_branch 
