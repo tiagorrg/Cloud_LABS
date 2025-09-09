@@ -61,3 +61,12 @@ git branch old-root a8556dc
 # Лабораторная работа №5 «Ветвление. Конфликты» 
 
 git checkout -b my_first_branch
+git add in_branch.txt
+git commit -m "add in_branch.txt file"
+
+git checkout main
+
+git checkout -b new_branch
+
+git add 1.txt
+git commit -m "add new row to 1.txt"
