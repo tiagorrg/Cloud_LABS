@@ -1,1 +1,2 @@
 My fix in 1.txt
+New important feature
